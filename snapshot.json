@@ -1,94 +1,94 @@
 {
-  "timestamp": "2026-12-12T12:32:32.003600+00:00",
-  "eth_price_usd": 1464.47,
+  "timestamp": "2026-12-13T07:05:21.453255+00:00",
+  "eth_price_usd": 1486.13,
   "gas_gwei": 50.0,
   "gas_eth": 0.0105,
   "user_eth_amount": 1.0,
   "results": [
     {
-      "protocol": "everstrat",
-      "symbol": "ETH",
-      "tvlUsd": 11563,
-      "base_apy": 31.17956,
-      "net_apy": 31.16906,
-      "url": "https://defillama.com/yields/pool/21f15def-69a7-578a-b2aa-69196267060a"
-    },
-    {
-      "protocol": "harvest-finance",
+      "protocol": "btr-v2",
       "symbol": "WETH",
-      "tvlUsd": 51267,
-      "base_apy": 16.59,
-      "net_apy": 16.5795,
-      "url": "https://defillama.com/yields/pool/39a24699-73d4-5335-a50a-6e51d6aa508d"
+      "tvlUsd": 11095,
+      "base_apy": 17.04694,
+      "net_apy": 17.03644,
+      "url": "https://defillama.com/yields/pool/3e880bfb-8d08-5ffa-b160-36073d264517"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 12873,
+      "tvlUsd": 12921,
       "base_apy": 15.88168,
       "net_apy": 15.87118,
       "url": "https://defillama.com/yields/pool/6360b649-5821-4690-991c-f9ff3bd47b7b"
     },
     {
-      "protocol": "fluid-lite",
+      "protocol": "everstrat",
       "symbol": "ETH",
-      "tvlUsd": 98162862,
-      "base_apy": 10.83459,
-      "net_apy": 10.82409,
-      "url": "https://defillama.com/yields/pool/e72916f7-a2d1-47ad-a4b9-2b054337cfd6"
-    },
-    {
-      "protocol": "btr-v2",
-      "symbol": "WETH",
-      "tvlUsd": 14810,
-      "base_apy": 10.77323,
-      "net_apy": 10.76273,
-      "url": "https://defillama.com/yields/pool/3e880bfb-8d08-5ffa-b160-36073d264517"
+      "tvlUsd": 11600,
+      "base_apy": 11.41636,
+      "net_apy": 11.40586,
+      "url": "https://defillama.com/yields/pool/21f15def-69a7-578a-b2aa-69196267060a"
     },
     {
       "protocol": "snowbl-capital",
       "symbol": "WETH",
-      "tvlUsd": 28680,
+      "tvlUsd": 28915,
       "base_apy": 10.51659,
       "net_apy": 10.50609,
       "url": "https://defillama.com/yields/pool/13530dba-6188-509c-a38f-457b33245114"
     },
     {
+      "protocol": "harvest-finance",
+      "symbol": "WETH",
+      "tvlUsd": 51600,
+      "base_apy": 8.63,
+      "net_apy": 8.6195,
+      "url": "https://defillama.com/yields/pool/39a24699-73d4-5335-a50a-6e51d6aa508d"
+    },
+    {
       "protocol": "beefy",
       "symbol": "WETH",
-      "tvlUsd": 67555,
-      "base_apy": 8.2872,
-      "net_apy": 8.2767,
+      "tvlUsd": 68502,
+      "base_apy": 8.55484,
+      "net_apy": 8.54434,
       "url": "https://defillama.com/yields/pool/91d72a7b-e8f2-5f07-8633-08abd829bf07"
+    },
+    {
+      "protocol": "fluid-lite",
+      "symbol": "ETH",
+      "tvlUsd": 98908373,
+      "base_apy": 8.27471,
+      "net_apy": 8.26421,
+      "url": "https://defillama.com/yields/pool/e72916f7-a2d1-47ad-a4b9-2b054337cfd6"
     },
     {
       "protocol": "across",
       "symbol": "WETH",
-      "tvlUsd": 2178579,
-      "base_apy": 7.7379,
-      "net_apy": 7.7274,
+      "tvlUsd": 2195294,
+      "base_apy": 7.74777,
+      "net_apy": 7.73727,
       "url": "https://defillama.com/yields/pool/5f92620a-e60b-4871-baee-1e47cb074764"
     },
     {
       "protocol": "ipor-fusion",
       "symbol": "WETH",
-      "tvlUsd": 2889827,
-      "base_apy": 6.86487,
-      "net_apy": 6.85437,
+      "tvlUsd": 2911978,
+      "base_apy": 6.83561,
+      "net_apy": 6.82511,
       "url": "https://defillama.com/yields/pool/b01b6734-1ceb-4427-8a03-36fe9bd726b1"
     },
     {
       "protocol": "peapods-finance",
       "symbol": "WETH",
-      "tvlUsd": 22000,
-      "base_apy": 6.65771,
-      "net_apy": 6.64721,
+      "tvlUsd": 22179,
+      "base_apy": 6.65855,
+      "net_apy": 6.64805,
       "url": "https://defillama.com/yields/pool/52ca4394-9c57-454f-9a9a-893f59a99135"
     },
     {
       "protocol": "bracket-vaults",
       "symbol": "WETH",
-      "tvlUsd": 31161,
+      "tvlUsd": 31399,
       "base_apy": 6,
       "net_apy": 5.9895,
       "url": "https://defillama.com/yields/pool/1e4f8d85-11dd-4dbe-a1a9-7edf0fc5a58f"
@@ -96,17 +96,17 @@
     {
       "protocol": "neverland",
       "symbol": "WETH",
-      "tvlUsd": 271686,
-      "base_apy": 5.92572,
-      "net_apy": 5.91522,
+      "tvlUsd": 274263,
+      "base_apy": 5.76047,
+      "net_apy": 5.74997,
       "url": "https://defillama.com/yields/pool/226ca3b7-162a-441c-ad87-047fcf2a1fc7"
     },
     {
       "protocol": "autofinance",
       "symbol": "WETH",
-      "tvlUsd": 10706876,
-      "base_apy": 5.65688,
-      "net_apy": 5.64638,
+      "tvlUsd": 10697586,
+      "base_apy": 5.57316,
+      "net_apy": 5.56266,
       "url": "https://defillama.com/yields/pool/e9a686bf-21ed-4f78-82be-cd32625c4725"
     },
     {
@@ -118,68 +118,44 @@
       "url": "https://defillama.com/yields/pool/bd067f51-884d-4e5b-870e-325921c77a3b"
     },
     {
-      "protocol": "harvest-finance",
-      "symbol": "ETH",
-      "tvlUsd": 16833,
-      "base_apy": 5.33,
-      "net_apy": 5.3195,
-      "url": "https://defillama.com/yields/pool/246d9534-f0f0-4386-acd8-548f445a7509"
-    },
-    {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 16063939,
-      "base_apy": 4.89875,
-      "net_apy": 4.88825,
+      "tvlUsd": 16576710,
+      "base_apy": 4.85559,
+      "net_apy": 4.84509,
       "url": "https://defillama.com/yields/pool/82969010-fb6e-4af6-a72c-55c8da9c78cf"
     },
     {
       "protocol": "arcadia-v2",
       "symbol": "WETH",
-      "tvlUsd": 41351,
-      "base_apy": 4.59294,
-      "net_apy": 4.58244,
+      "tvlUsd": 41727,
+      "base_apy": 4.59117,
+      "net_apy": 4.58067,
       "url": "https://defillama.com/yields/pool/2e8d67b9-d543-4ee3-b257-4c303ed7c277"
-    },
-    {
-      "protocol": "native-credit-pool",
-      "symbol": "WETH",
-      "tvlUsd": 1790780,
-      "base_apy": 4.522,
-      "net_apy": 4.5115,
-      "url": "https://defillama.com/yields/pool/76aa8b2e-c5cd-4ae5-8182-c74ee969d71d"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 48500,
+      "tvlUsd": 63530,
       "base_apy": 4.42007,
       "net_apy": 4.40957,
       "url": "https://defillama.com/yields/pool/5cb2bc4b-df91-4277-881d-7d5a63958214"
     },
     {
-      "protocol": "ipor-fusion",
-      "symbol": "WETH",
-      "tvlUsd": 2033278,
-      "base_apy": 3.85784,
-      "net_apy": 3.84734,
-      "url": "https://defillama.com/yields/pool/9bc9efe0-a3d0-4fba-bf76-fd2ee5b49a35"
-    },
-    {
       "protocol": "sentora-curator",
       "symbol": "WETH",
-      "tvlUsd": 959117,
-      "base_apy": 3.84235,
-      "net_apy": 3.83185,
+      "tvlUsd": 966553,
+      "base_apy": 3.85653,
+      "net_apy": 3.84603,
       "url": "https://defillama.com/yields/pool/d5dc1886-d376-53c6-8aef-bd82a2612ea8"
     },
     {
       "protocol": "ipor-fusion",
       "symbol": "WETH",
-      "tvlUsd": 2124389,
-      "base_apy": 3.81382,
-      "net_apy": 3.80332,
-      "url": "https://defillama.com/yields/pool/03e9d970-3a5a-4aa7-aa3e-0e2fd839a0ec"
+      "tvlUsd": 2049756,
+      "base_apy": 3.80718,
+      "net_apy": 3.79668,
+      "url": "https://defillama.com/yields/pool/9bc9efe0-a3d0-4fba-bf76-fd2ee5b49a35"
     },
     {
       "protocol": "woofi-earn",
@@ -200,7 +176,7 @@
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 47607,
+      "tvlUsd": 47289,
       "base_apy": 3.63776,
       "net_apy": 3.62726,
       "url": "https://defillama.com/yields/pool/fa69efd1-617d-4837-b826-9cc3d0076c8b"
@@ -208,7 +184,7 @@
     {
       "protocol": "pareto-credit",
       "symbol": "WETH",
-      "tvlUsd": 33401,
+      "tvlUsd": 33656,
       "base_apy": 3.6,
       "net_apy": 3.5895,
       "url": "https://defillama.com/yields/pool/c53a0ab7-8439-5b41-bf5f-03a6d1c376c3"
@@ -224,55 +200,55 @@
     {
       "protocol": "yearn-finance",
       "symbol": "WETH",
-      "tvlUsd": 7111910,
-      "base_apy": 3.47683,
-      "net_apy": 3.46633,
+      "tvlUsd": 7196606,
+      "base_apy": 3.49791,
+      "net_apy": 3.48741,
       "url": "https://defillama.com/yields/pool/7df4c62f-7851-43d9-9d9f-f0c5bf9cec32"
     },
     {
-      "protocol": "stakingverse",
-      "symbol": "ETH",
-      "tvlUsd": 2412963,
-      "base_apy": 3.42361,
-      "net_apy": 3.41311,
-      "url": "https://defillama.com/yields/pool/04e7be1d-10b6-5c62-b570-27dceeb7612d"
+      "protocol": "native-credit-pool",
+      "symbol": "WETH",
+      "tvlUsd": 1804635,
+      "base_apy": 3.374,
+      "net_apy": 3.3635,
+      "url": "https://defillama.com/yields/pool/76aa8b2e-c5cd-4ae5-8182-c74ee969d71d"
     },
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 11312,
-      "base_apy": 3.31739,
-      "net_apy": 3.30689,
+      "tvlUsd": 11093,
+      "base_apy": 3.35296,
+      "net_apy": 3.34246,
       "url": "https://defillama.com/yields/pool/b132f4e0-d9ea-5be3-b43a-288802a4280b"
     },
     {
       "protocol": "lista-lending",
       "symbol": "WETH",
-      "tvlUsd": 4358828,
-      "base_apy": 3.28613,
-      "net_apy": 3.27563,
+      "tvlUsd": 4346599,
+      "base_apy": 3.30212,
+      "net_apy": 3.29162,
       "url": "https://defillama.com/yields/pool/45e23921-be3d-5419-9642-f1aa799307e6"
-    },
-    {
-      "protocol": "stakewise-v3",
-      "symbol": "ETH",
-      "tvlUsd": 62776222,
-      "base_apy": 3.25734,
-      "net_apy": 3.24684,
-      "url": "https://defillama.com/yields/pool/05fca0cd-a063-547f-9dc4-41b41337e792"
     },
     {
       "protocol": "ipor-fusion",
       "symbol": "WETH",
-      "tvlUsd": 1112552,
-      "base_apy": 3.14247,
-      "net_apy": 3.13197,
+      "tvlUsd": 2142137,
+      "base_apy": 3.14378,
+      "net_apy": 3.13328,
+      "url": "https://defillama.com/yields/pool/03e9d970-3a5a-4aa7-aa3e-0e2fd839a0ec"
+    },
+    {
+      "protocol": "ipor-fusion",
+      "symbol": "WETH",
+      "tvlUsd": 1121540,
+      "base_apy": 3.14227,
+      "net_apy": 3.13177,
       "url": "https://defillama.com/yields/pool/a1dc9b8c-bf6b-4132-8578-a501c063a3c8"
     },
     {
       "protocol": "harvest-finance",
       "symbol": "ETH",
-      "tvlUsd": 1040087,
+      "tvlUsd": 1047180,
       "base_apy": 3.14,
       "net_apy": 3.1295,
       "url": "https://defillama.com/yields/pool/45ae301e-ed6a-5254-a5b9-176154b5e670"
@@ -280,7 +256,7 @@
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 118643,
+      "tvlUsd": 104307,
       "base_apy": 3.10054,
       "net_apy": 3.09004,
       "url": "https://defillama.com/yields/pool/843a9be6-6646-4e5d-b34a-bcb45bea6d6d"
@@ -288,7 +264,7 @@
     {
       "protocol": "harvest-finance",
       "symbol": "ETH",
-      "tvlUsd": 1086266,
+      "tvlUsd": 1093043,
       "base_apy": 2.87,
       "net_apy": 2.8595,
       "url": "https://defillama.com/yields/pool/edb8b112-dfbd-4a6b-b504-bf8199236628"
@@ -304,103 +280,119 @@
     {
       "protocol": "harvest-finance",
       "symbol": "WETH",
-      "tvlUsd": 2125158,
+      "tvlUsd": 2139029,
       "base_apy": 2.85,
       "net_apy": 2.8395,
       "url": "https://defillama.com/yields/pool/b56ecd94-1433-412b-9ebd-c313e5ae78cb"
     },
     {
+      "protocol": "stakingverse",
+      "symbol": "ETH",
+      "tvlUsd": 2466684,
+      "base_apy": 2.66524,
+      "net_apy": 2.65474,
+      "url": "https://defillama.com/yields/pool/04e7be1d-10b6-5c62-b570-27dceeb7612d"
+    },
+    {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 1520389,
-      "base_apy": 2.66413,
-      "net_apy": 2.65363,
+      "tvlUsd": 1532151,
+      "base_apy": 2.66504,
+      "net_apy": 2.65454,
       "url": "https://defillama.com/yields/pool/63339201-f070-41e4-94cf-85dc19637da4"
+    },
+    {
+      "protocol": "stakewise-v3",
+      "symbol": "ETH",
+      "tvlUsd": 64542708,
+      "base_apy": 2.65146,
+      "net_apy": 2.64096,
+      "url": "https://defillama.com/yields/pool/05fca0cd-a063-547f-9dc4-41b41337e792"
     },
     {
       "protocol": "beefy",
       "symbol": "WETH",
-      "tvlUsd": 38810,
-      "base_apy": 2.58485,
-      "net_apy": 2.57435,
+      "tvlUsd": 39047,
+      "base_apy": 2.57511,
+      "net_apy": 2.56461,
       "url": "https://defillama.com/yields/pool/3fba8dfb-7366-4048-b648-456bea81f4d4"
     },
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 12274177,
-      "base_apy": 2.49091,
-      "net_apy": 2.48041,
+      "tvlUsd": 12382103,
+      "base_apy": 2.52471,
+      "net_apy": 2.51421,
       "url": "https://defillama.com/yields/pool/951e4e49-9760-49a3-aea9-bd832384219f"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 493205,
+      "tvlUsd": 497515,
       "base_apy": 2.49017,
       "net_apy": 2.47967,
       "url": "https://defillama.com/yields/pool/7909e3f2-f00f-5e8e-9655-0d7e189794a3"
     },
     {
-      "protocol": "kinetic",
+      "protocol": "ipor-fusion",
       "symbol": "WETH",
-      "tvlUsd": 528313,
-      "base_apy": 2.4328,
-      "net_apy": 2.4223,
-      "url": "https://defillama.com/yields/pool/477f1419-4c04-4f1e-a35e-1b200da694f1"
+      "tvlUsd": 33353,
+      "base_apy": 2.39327,
+      "net_apy": 2.38277,
+      "url": "https://defillama.com/yields/pool/8f27e6d6-1d14-4611-8ea6-51482d0921ef"
     },
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 2684066,
-      "base_apy": 2.33056,
-      "net_apy": 2.32006,
+      "tvlUsd": 2707510,
+      "base_apy": 2.33057,
+      "net_apy": 2.32007,
       "url": "https://defillama.com/yields/pool/8230dac6-31e8-5957-b442-90509858cc68"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 15358,
+      "tvlUsd": 16066,
       "base_apy": 2.27193,
       "net_apy": 2.26143,
       "url": "https://defillama.com/yields/pool/d208e715-bb11-49cb-8ff0-33985050c76a"
     },
     {
-      "protocol": "ipor-fusion",
-      "symbol": "WETH",
-      "tvlUsd": 33100,
-      "base_apy": 2.26564,
-      "net_apy": 2.25514,
-      "url": "https://defillama.com/yields/pool/8f27e6d6-1d14-4611-8ea6-51482d0921ef"
-    },
-    {
       "protocol": "beefy",
       "symbol": "WETH",
-      "tvlUsd": 45150,
+      "tvlUsd": 45424,
       "base_apy": 2.25849,
       "net_apy": 2.24799,
       "url": "https://defillama.com/yields/pool/f3d2bed4-84ff-519d-81ad-7222afaeb2d7"
     },
     {
-      "protocol": "yearn-finance",
+      "protocol": "kinetic",
       "symbol": "WETH",
-      "tvlUsd": 6023825,
-      "base_apy": 2.24997,
-      "net_apy": 2.23947,
-      "url": "https://defillama.com/yields/pool/2b840e0a-2823-4972-9bfc-8b766c90374b"
+      "tvlUsd": 576512,
+      "base_apy": 2.25491,
+      "net_apy": 2.24441,
+      "url": "https://defillama.com/yields/pool/477f1419-4c04-4f1e-a35e-1b200da694f1"
     },
     {
       "protocol": "dolomite",
       "symbol": "WETH",
-      "tvlUsd": 693808,
-      "base_apy": 2.2321,
-      "net_apy": 2.2216,
+      "tvlUsd": 706116,
+      "base_apy": 2.23118,
+      "net_apy": 2.22068,
       "url": "https://defillama.com/yields/pool/655ca962-e0ac-424c-84f9-2fe4fbb0fef4"
+    },
+    {
+      "protocol": "yearn-finance",
+      "symbol": "WETH",
+      "tvlUsd": 6060143,
+      "base_apy": 2.22089,
+      "net_apy": 2.21039,
+      "url": "https://defillama.com/yields/pool/2b840e0a-2823-4972-9bfc-8b766c90374b"
     },
     {
       "protocol": "harvest-finance",
       "symbol": "ETH",
-      "tvlUsd": 137237,
+      "tvlUsd": 138092,
       "base_apy": 2.21,
       "net_apy": 2.1995,
       "url": "https://defillama.com/yields/pool/f52fcbc6-88a8-42b0-965e-563f1d1e52da"
@@ -408,7 +400,7 @@
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 43181,
+      "tvlUsd": 40356,
       "base_apy": 2.16448,
       "net_apy": 2.15398,
       "url": "https://defillama.com/yields/pool/04d7c9db-e391-4d00-b2ca-32349d855aa6"
@@ -416,15 +408,15 @@
     {
       "protocol": "hatom-lending",
       "symbol": "WETH",
-      "tvlUsd": 95966,
-      "base_apy": 1.90612,
-      "net_apy": 1.89562,
+      "tvlUsd": 96940,
+      "base_apy": 1.90552,
+      "net_apy": 1.89502,
       "url": "https://defillama.com/yields/pool/8c877233-8919-4146-90c9-0c39beb77f20"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 14481,
+      "tvlUsd": 15567,
       "base_apy": 1.85496,
       "net_apy": 1.84446,
       "url": "https://defillama.com/yields/pool/406783d2-85bc-4d9e-b6e6-0765dd395f6c"
@@ -432,383 +424,367 @@
     {
       "protocol": "autofinance",
       "symbol": "WETH",
-      "tvlUsd": 98153,
-      "base_apy": 1.7922,
-      "net_apy": 1.7817,
+      "tvlUsd": 98737,
+      "base_apy": 1.78873,
+      "net_apy": 1.77823,
       "url": "https://defillama.com/yields/pool/fb969501-889f-4cab-b9b5-dfd67d9e298d"
     },
     {
       "protocol": "yearn-finance",
       "symbol": "WETH",
-      "tvlUsd": 91898,
-      "base_apy": 1.76761,
-      "net_apy": 1.75711,
+      "tvlUsd": 92452,
+      "base_apy": 1.78592,
+      "net_apy": 1.77542,
       "url": "https://defillama.com/yields/pool/92fa2c73-533f-4158-8c9c-fadb1e088fa2"
     },
     {
       "protocol": "beefy",
       "symbol": "WETH",
-      "tvlUsd": 10812,
-      "base_apy": 1.74632,
-      "net_apy": 1.73582,
+      "tvlUsd": 10878,
+      "base_apy": 1.74032,
+      "net_apy": 1.72982,
       "url": "https://defillama.com/yields/pool/42b4ff35-e40a-4cdc-939c-7eb323eba2f9"
+    },
+    {
+      "protocol": "compound-v3",
+      "symbol": "WETH",
+      "tvlUsd": 54266,
+      "base_apy": 1.70777,
+      "net_apy": 1.69727,
+      "url": "https://defillama.com/yields/pool/c0b1d745-7fe9-4c27-a95d-b02aa9d26465"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 2449841,
-      "base_apy": 1.74,
-      "net_apy": 1.7295,
+      "tvlUsd": 2508235,
+      "base_apy": 1.67,
+      "net_apy": 1.6595,
       "url": "https://defillama.com/yields/pool/c0b49fb8-d73c-42ec-8538-c2b3feb69242"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 148186,
-      "base_apy": 1.74,
-      "net_apy": 1.7295,
+      "tvlUsd": 151041,
+      "base_apy": 1.67,
+      "net_apy": 1.6595,
       "url": "https://defillama.com/yields/pool/03fcfbc2-fe99-43fd-98b1-9dd3cbb5ae60"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 76287,
-      "base_apy": 1.74,
-      "net_apy": 1.7295,
+      "tvlUsd": 96464,
+      "base_apy": 1.67,
+      "net_apy": 1.6595,
       "url": "https://defillama.com/yields/pool/2319c901-a49e-43d7-9901-f9ef7a6b1480"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 64751,
-      "base_apy": 1.74,
-      "net_apy": 1.7295,
+      "tvlUsd": 65998,
+      "base_apy": 1.67,
+      "net_apy": 1.6595,
       "url": "https://defillama.com/yields/pool/737aaec1-9079-40d3-9e8a-71510df68386"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 25644,
-      "base_apy": 1.74,
-      "net_apy": 1.7295,
+      "tvlUsd": 26138,
+      "base_apy": 1.67,
+      "net_apy": 1.6595,
       "url": "https://defillama.com/yields/pool/a090722b-2710-4967-90c3-0333c9c31ed1"
-    },
-    {
-      "protocol": "compound-v3",
-      "symbol": "WETH",
-      "tvlUsd": 54179,
-      "base_apy": 1.70067,
-      "net_apy": 1.69017,
-      "url": "https://defillama.com/yields/pool/c0b1d745-7fe9-4c27-a95d-b02aa9d26465"
-    },
-    {
-      "protocol": "euler-v2",
-      "symbol": "WETH",
-      "tvlUsd": 29936,
-      "base_apy": 1.6253,
-      "net_apy": 1.6148,
-      "url": "https://defillama.com/yields/pool/6220a31d-7c3f-4bf6-91ee-f026c9d35e92"
-    },
-    {
-      "protocol": "compound-v3",
-      "symbol": "ETH",
-      "tvlUsd": 14697140,
-      "base_apy": 1.60846,
-      "net_apy": 1.59796,
-      "url": "https://defillama.com/yields/pool/85c57261-b75b-4447-a115-d79b1a7de8ed"
     },
     {
       "protocol": "yearn-finance",
       "symbol": "WETH",
-      "tvlUsd": 454322,
-      "base_apy": 1.59635,
-      "net_apy": 1.58585,
+      "tvlUsd": 457062,
+      "base_apy": 1.63687,
+      "net_apy": 1.62637,
       "url": "https://defillama.com/yields/pool/446f4bcd-5b02-5456-95e2-015aa435a194"
+    },
+    {
+      "protocol": "compound-v3",
+      "symbol": "ETH",
+      "tvlUsd": 13946341,
+      "base_apy": 1.63127,
+      "net_apy": 1.62077,
+      "url": "https://defillama.com/yields/pool/85c57261-b75b-4447-a115-d79b1a7de8ed"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 31435741,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 32066592,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/cbb9fc26-2b9e-436a-95d0-c75e2c0f5869"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 16003357,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 16320221,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/1262521f-3ba5-47d7-b035-ace072a0d0df"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 1313246,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 1338552,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/8966809c-9377-44bf-b72e-a95fe490fece"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 880525,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 888472,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/82da3bb0-00b6-4d88-b720-8435a3affd48"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 759658,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 774296,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/49373934-7cf1-48c2-a708-94e52f552ff3"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 210771,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 214833,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/7482f0b2-2ea1-4cef-82b9-d09192bbe2e9"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 34317,
-      "base_apy": 1.58,
-      "net_apy": 1.5695,
+      "tvlUsd": 34978,
+      "base_apy": 1.63,
+      "net_apy": 1.6195,
       "url": "https://defillama.com/yields/pool/13f4ca38-13f8-4e56-80fc-e7687f5d6599"
+    },
+    {
+      "protocol": "euler-v2",
+      "symbol": "WETH",
+      "tvlUsd": 30806,
+      "base_apy": 1.61165,
+      "net_apy": 1.60115,
+      "url": "https://defillama.com/yields/pool/6220a31d-7c3f-4bf6-91ee-f026c9d35e92"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 3397747,
-      "base_apy": 1.51056,
-      "net_apy": 1.50006,
+      "tvlUsd": 3167212,
+      "base_apy": 1.54336,
+      "net_apy": 1.53286,
       "url": "https://defillama.com/yields/pool/ef8c5c38-6a41-4383-9dc8-6fb31e69a0c9"
     },
     {
       "protocol": "gearbox",
       "symbol": "WETH",
-      "tvlUsd": 454891,
-      "base_apy": 1.48954,
-      "net_apy": 1.47904,
+      "tvlUsd": 458370,
+      "base_apy": 1.4895,
+      "net_apy": 1.479,
       "url": "https://defillama.com/yields/pool/5d06dfea-61f8-4807-a148-bff73c059092"
     },
     {
       "protocol": "dolomite",
       "symbol": "WETH",
-      "tvlUsd": 160242,
-      "base_apy": 1.44193,
-      "net_apy": 1.43143,
+      "tvlUsd": 161202,
+      "base_apy": 1.44196,
+      "net_apy": 1.43146,
       "url": "https://defillama.com/yields/pool/f78c355d-df33-44bf-96b1-39481a0dd89e"
     },
     {
       "protocol": "aave-v4",
       "symbol": "WETH",
-      "tvlUsd": 15050630,
-      "base_apy": 1.4208,
-      "net_apy": 1.4103,
+      "tvlUsd": 14535689,
+      "base_apy": 1.44046,
+      "net_apy": 1.42996,
       "url": "https://defillama.com/yields/pool/e25b2934-8c6c-468a-b680-d6cba811b85f"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 27440116,
-      "base_apy": 1.41542,
-      "net_apy": 1.40492,
-      "url": "https://defillama.com/yields/pool/23405eee-97e7-4b8e-8625-19c3a36047e8"
-    },
-    {
-      "protocol": "aave-v3",
-      "symbol": "WETH",
-      "tvlUsd": 2129534,
-      "base_apy": 1.40953,
-      "net_apy": 1.39903,
+      "tvlUsd": 2189508,
+      "base_apy": 1.39859,
+      "net_apy": 1.38809,
       "url": "https://defillama.com/yields/pool/3e332a41-3a15-41bc-8d5c-438c09609349"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 491873318,
-      "base_apy": 1.35875,
-      "net_apy": 1.34825,
+      "tvlUsd": 28459502,
+      "base_apy": 1.39684,
+      "net_apy": 1.38634,
+      "url": "https://defillama.com/yields/pool/23405eee-97e7-4b8e-8625-19c3a36047e8"
+    },
+    {
+      "protocol": "aave-v3",
+      "symbol": "WETH",
+      "tvlUsd": 499089353,
+      "base_apy": 1.35559,
+      "net_apy": 1.34509,
       "url": "https://defillama.com/yields/pool/e880e828-ca59-4ec6-8d4f-27182a4dc23d"
     },
     {
       "protocol": "spark-savings",
       "symbol": "ETH",
-      "tvlUsd": 33714393,
+      "tvlUsd": 33949067,
       "base_apy": 1.35,
       "net_apy": 1.3395,
       "url": "https://defillama.com/yields/pool/bace601a-530a-432c-9b79-8c6451de25ea"
     },
     {
+      "protocol": "sparklend",
+      "symbol": "WETH",
+      "tvlUsd": 198802275,
+      "base_apy": 1.33803,
+      "net_apy": 1.32753,
+      "url": "https://defillama.com/yields/pool/24195b31-d749-445f-bf9e-b65aa025ebdd"
+    },
+    {
+      "protocol": "beefy",
+      "symbol": "WETH",
+      "tvlUsd": 166877,
+      "base_apy": 1.33743,
+      "net_apy": 1.32693,
+      "url": "https://defillama.com/yields/pool/557cc9ea-303b-4653-a33d-0451f16c36ee"
+    },
+    {
+      "protocol": "compound-v3",
+      "symbol": "WETH",
+      "tvlUsd": 274486,
+      "base_apy": 1.33298,
+      "net_apy": 1.32248,
+      "url": "https://defillama.com/yields/pool/7993b97d-12c3-4a36-b6b6-5b37bac4f8ae"
+    },
+    {
       "protocol": "yo-protocol",
       "symbol": "WETH",
-      "tvlUsd": 2461171,
-      "base_apy": 1.3375,
-      "net_apy": 1.327,
+      "tvlUsd": 2476851,
+      "base_apy": 1.2948,
+      "net_apy": 1.2843,
       "url": "https://defillama.com/yields/pool/2070ceaf-eedb-4795-9ede-6841ec515e1a"
     },
     {
       "protocol": "yo-protocol",
       "symbol": "WETH",
-      "tvlUsd": 521579,
-      "base_apy": 1.3375,
-      "net_apy": 1.327,
+      "tvlUsd": 525582,
+      "base_apy": 1.2948,
+      "net_apy": 1.2843,
       "url": "https://defillama.com/yields/pool/30cd7c50-3aea-4364-80c7-4b4c964ffaca"
-    },
-    {
-      "protocol": "beefy",
-      "symbol": "WETH",
-      "tvlUsd": 165874,
-      "base_apy": 1.33706,
-      "net_apy": 1.32656,
-      "url": "https://defillama.com/yields/pool/557cc9ea-303b-4653-a33d-0451f16c36ee"
-    },
-    {
-      "protocol": "sparklend",
-      "symbol": "WETH",
-      "tvlUsd": 196639773,
-      "base_apy": 1.32585,
-      "net_apy": 1.31535,
-      "url": "https://defillama.com/yields/pool/24195b31-d749-445f-bf9e-b65aa025ebdd"
     },
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 12441,
-      "base_apy": 1.29198,
-      "net_apy": 1.28148,
+      "tvlUsd": 12550,
+      "base_apy": 1.29199,
+      "net_apy": 1.28149,
       "url": "https://defillama.com/yields/pool/58b39751-4786-404d-a28a-44795235621e"
-    },
-    {
-      "protocol": "compound-v3",
-      "symbol": "WETH",
-      "tvlUsd": 411066,
-      "base_apy": 1.24792,
-      "net_apy": 1.23742,
-      "url": "https://defillama.com/yields/pool/7993b97d-12c3-4a36-b6b6-5b37bac4f8ae"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 4264132,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 4346002,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/a980d165-d64a-45d8-b9c9-de2d628f5f23"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 969496,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 988178,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/83514d43-0677-43ca-96be-7b33160f4a19"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 246578,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 251486,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/c531430b-4ad9-45a0-8f76-976d3964a77e"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 204859,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 206624,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/12c58026-7208-4899-9f0c-dfc293513a3d"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 189673,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 193328,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/800e0039-11a1-4b9e-b999-eb7475fdea7e"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "ETH",
-      "tvlUsd": 19172,
-      "base_apy": 1.23,
-      "net_apy": 1.2195,
+      "tvlUsd": 19541,
+      "base_apy": 1.22,
+      "net_apy": 1.2095,
       "url": "https://defillama.com/yields/pool/b73e74d5-c383-402c-939b-accafbf1c36c"
     },
     {
-      "protocol": "symbiosis",
+      "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 10615,
-      "base_apy": 1.11591,
-      "net_apy": 1.10541,
-      "url": "https://defillama.com/yields/pool/915ef8e8-f6d7-46d8-870c-d626499dae78"
+      "tvlUsd": 225702,
+      "base_apy": 1.12204,
+      "net_apy": 1.11154,
+      "url": "https://defillama.com/yields/pool/e30876ae-e9d3-4ab1-bf5b-96920f4fc9ba"
     },
     {
       "protocol": "harvest-finance",
       "symbol": "ETH",
-      "tvlUsd": 13104,
-      "base_apy": 1.11,
-      "net_apy": 1.0995,
+      "tvlUsd": 13185,
+      "base_apy": 1.1,
+      "net_apy": 1.0895,
       "url": "https://defillama.com/yields/pool/e96154ca-13b3-4072-b43a-57e1e3930a1f"
     },
     {
       "protocol": "ipor-fusion",
       "symbol": "WETH",
-      "tvlUsd": 14538,
-      "base_apy": 1.09733,
-      "net_apy": 1.08683,
+      "tvlUsd": 14651,
+      "base_apy": 1.09088,
+      "net_apy": 1.08038,
       "url": "https://defillama.com/yields/pool/80c35058-a309-4526-a696-8ee309fa8a46"
-    },
-    {
-      "protocol": "euler-v2",
-      "symbol": "WETH",
-      "tvlUsd": 234373,
-      "base_apy": 1.06555,
-      "net_apy": 1.05505,
-      "url": "https://defillama.com/yields/pool/e30876ae-e9d3-4ab1-bf5b-96920f4fc9ba"
     },
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 404864,
-      "base_apy": 0.99594,
-      "net_apy": 0.98544,
+      "tvlUsd": 407860,
+      "base_apy": 0.99607,
+      "net_apy": 0.98557,
       "url": "https://defillama.com/yields/pool/be3d7cb9-f008-4050-8802-13ea505bcbdf"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 1052539,
-      "base_apy": 0.95682,
-      "net_apy": 0.94632,
+      "tvlUsd": 1060576,
+      "base_apy": 0.9576,
+      "net_apy": 0.9471,
       "url": "https://defillama.com/yields/pool/40a5252b-305d-495a-9582-664a09ef2dc5"
-    },
-    {
-      "protocol": "moonwell-lending",
-      "symbol": "ETH",
-      "tvlUsd": 12488,
-      "base_apy": 0.95217,
-      "net_apy": 0.94167,
-      "url": "https://defillama.com/yields/pool/f65459ef-ebfa-496d-8f3f-23a328c6e78d"
     },
     {
       "protocol": "harvest-finance",
       "symbol": "WETH",
-      "tvlUsd": 14545,
-      "base_apy": 0.95,
-      "net_apy": 0.9395,
+      "tvlUsd": 14635,
+      "base_apy": 0.94,
+      "net_apy": 0.9295,
       "url": "https://defillama.com/yields/pool/57dba277-4228-4cb8-acd8-62c9c46c7cd6"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 53052,
+      "tvlUsd": 53514,
       "base_apy": 0.93255,
       "net_apy": 0.92205,
       "url": "https://defillama.com/yields/pool/944d3bd5-9a31-40a8-b7ac-fb0258ae569f"
@@ -816,15 +792,23 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 20975523,
-      "base_apy": 0.91016,
-      "net_apy": 0.89966,
+      "tvlUsd": 21262466,
+      "base_apy": 0.90825,
+      "net_apy": 0.89775,
       "url": "https://defillama.com/yields/pool/e302de4d-952e-4e18-9749-0a9dc86e98bc"
+    },
+    {
+      "protocol": "vesper",
+      "symbol": "ETH",
+      "tvlUsd": 670429,
+      "base_apy": 0.87,
+      "net_apy": 0.8595,
+      "url": "https://defillama.com/yields/pool/6c35eb78-d809-4717-b09b-0cc6814a0e7e"
     },
     {
       "protocol": "kinza-finance",
       "symbol": "ETH",
-      "tvlUsd": 55913,
+      "tvlUsd": 56347,
       "base_apy": 0.8675,
       "net_apy": 0.857,
       "url": "https://defillama.com/yields/pool/abadece3-0fa6-4383-b4ce-68ae3cb8a50f"
@@ -832,103 +816,103 @@
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.84641,
-      "net_apy": 0.83591,
+      "tvlUsd": 286482,
+      "base_apy": 0.84527,
+      "net_apy": 0.83477,
       "url": "https://defillama.com/yields/pool/755541b1-6df1-4ae5-8e48-853640448dc6"
-    },
-    {
-      "protocol": "gains-network",
-      "symbol": "WETH",
-      "tvlUsd": 314212,
-      "base_apy": 0.81023,
-      "net_apy": 0.79973,
-      "url": "https://defillama.com/yields/pool/ba852dba-2778-4b00-a8e5-5ea40b56270f"
-    },
-    {
-      "protocol": "alchemix-v3",
-      "symbol": "WETH",
-      "tvlUsd": 132186,
-      "base_apy": 0.79924,
-      "net_apy": 0.78874,
-      "url": "https://defillama.com/yields/pool/b5f05b22-718f-549b-813d-430a24a6ed45"
     },
     {
       "protocol": "vesper",
       "symbol": "ETH",
-      "tvlUsd": 176804,
-      "base_apy": 0.79,
-      "net_apy": 0.7795,
+      "tvlUsd": 178553,
+      "base_apy": 0.81,
+      "net_apy": 0.7995,
       "url": "https://defillama.com/yields/pool/43e149fc-a0d8-4680-8bb5-8ba12f09e94a"
+    },
+    {
+      "protocol": "alchemix-v3",
+      "symbol": "WETH",
+      "tvlUsd": 133213,
+      "base_apy": 0.79824,
+      "net_apy": 0.78774,
+      "url": "https://defillama.com/yields/pool/b5f05b22-718f-549b-813d-430a24a6ed45"
     },
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 149564,
+      "tvlUsd": 150707,
       "base_apy": 0.76809,
       "net_apy": 0.75759,
       "url": "https://defillama.com/yields/pool/4eedc8b7-6314-4ac1-9966-dff2e1bebcf1"
     },
     {
+      "protocol": "alchemix-v3",
+      "symbol": "WETH",
+      "tvlUsd": 1319330,
+      "base_apy": 0.76783,
+      "net_apy": 0.75733,
+      "url": "https://defillama.com/yields/pool/77ffc09b-8e16-57d2-a7a7-d21d2f400b70"
+    },
+    {
+      "protocol": "vesper",
+      "symbol": "ETH",
+      "tvlUsd": 288948,
+      "base_apy": 0.73,
+      "net_apy": 0.7195,
+      "url": "https://defillama.com/yields/pool/aba92dbe-f256-4be3-8fd5-21d6b51bd69c"
+    },
+    {
       "protocol": "extra-finance-xlend",
       "symbol": "WETH",
-      "tvlUsd": 24985,
+      "tvlUsd": 25203,
       "base_apy": 0.72619,
       "net_apy": 0.71569,
       "url": "https://defillama.com/yields/pool/54392a64-2165-47a2-b08e-88dd61b8768c"
     },
     {
-      "protocol": "vesper",
+      "protocol": "moonwell-lending",
       "symbol": "ETH",
-      "tvlUsd": 286327,
-      "base_apy": 0.71,
-      "net_apy": 0.6995,
-      "url": "https://defillama.com/yields/pool/aba92dbe-f256-4be3-8fd5-21d6b51bd69c"
+      "tvlUsd": 23239,
+      "base_apy": 0.72492,
+      "net_apy": 0.71442,
+      "url": "https://defillama.com/yields/pool/f65459ef-ebfa-496d-8f3f-23a328c6e78d"
     },
     {
       "protocol": "save",
       "symbol": "ETH",
-      "tvlUsd": 110968,
+      "tvlUsd": 110293,
       "base_apy": 0.7,
       "net_apy": 0.6895,
       "url": "https://defillama.com/yields/pool/cb28058a-6d8b-4093-af17-e90c7eab138b"
     },
     {
-      "protocol": "alchemix-v3",
-      "symbol": "WETH",
-      "tvlUsd": 1314285,
-      "base_apy": 0.68279,
-      "net_apy": 0.67229,
-      "url": "https://defillama.com/yields/pool/77ffc09b-8e16-57d2-a7a7-d21d2f400b70"
-    },
-    {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 16300,
+      "tvlUsd": 16802,
       "base_apy": 0.68258,
       "net_apy": 0.67208,
       "url": "https://defillama.com/yields/pool/c27a31d8-999a-4681-bb9b-08159d053ccc"
     },
     {
-      "protocol": "vesper",
-      "symbol": "ETH",
-      "tvlUsd": 666418,
-      "base_apy": 0.68,
-      "net_apy": 0.6695,
-      "url": "https://defillama.com/yields/pool/6c35eb78-d809-4717-b09b-0cc6814a0e7e"
+      "protocol": "gains-network",
+      "symbol": "WETH",
+      "tvlUsd": 316652,
+      "base_apy": 0.65803,
+      "net_apy": 0.64753,
+      "url": "https://defillama.com/yields/pool/ba852dba-2778-4b00-a8e5-5ea40b56270f"
     },
     {
       "protocol": "project-0",
       "symbol": "ETH",
-      "tvlUsd": 398656,
-      "base_apy": 0.63602,
-      "net_apy": 0.62552,
+      "tvlUsd": 403111,
+      "base_apy": 0.63611,
+      "net_apy": 0.62561,
       "url": "https://defillama.com/yields/pool/37d329c3-483f-416d-97fd-58e6af764d49"
     },
     {
       "protocol": "vesu",
       "symbol": "ETH",
-      "tvlUsd": 28056,
+      "tvlUsd": 28293,
       "base_apy": 0.60024,
       "net_apy": 0.58974,
       "url": "https://defillama.com/yields/pool/d7fbc577-7e22-4a9a-b0dd-601ad50c0a0a"
@@ -936,39 +920,31 @@
     {
       "protocol": "aave-v3",
       "symbol": "ETH",
-      "tvlUsd": 6373585,
-      "base_apy": 0.55333,
-      "net_apy": 0.54283,
+      "tvlUsd": 6578434,
+      "base_apy": 0.52207,
+      "net_apy": 0.51157,
       "url": "https://defillama.com/yields/pool/91eed93a-e7e0-49fa-92c1-40f2b2768fd9"
     },
     {
       "protocol": "uwu-lend",
       "symbol": "WETH",
-      "tvlUsd": 11356,
-      "base_apy": 0.48039,
-      "net_apy": 0.46989,
+      "tvlUsd": 11443,
+      "base_apy": 0.47991,
+      "net_apy": 0.46941,
       "url": "https://defillama.com/yields/pool/c182eb7e-c3aa-4a5b-aeaa-4b1ef05cbf6d"
     },
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 411501,
-      "base_apy": 0.47763,
-      "net_apy": 0.46713,
+      "tvlUsd": 415096,
+      "base_apy": 0.47765,
+      "net_apy": 0.46715,
       "url": "https://defillama.com/yields/pool/39b18684-cf0c-471b-a991-4a65d399367a"
-    },
-    {
-      "protocol": "layerbank",
-      "symbol": "WETH",
-      "tvlUsd": 711756,
-      "base_apy": 0.46683,
-      "net_apy": 0.45633,
-      "url": "https://defillama.com/yields/pool/7302f215-ce1e-5141-9f3a-a7443c9702cf"
     },
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 217942,
+      "tvlUsd": 219845,
       "base_apy": 0.42,
       "net_apy": 0.4095,
       "url": "https://defillama.com/yields/pool/bc362a7d-e234-4264-8d76-f095382041bd"
@@ -976,7 +952,7 @@
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 86882,
+      "tvlUsd": 87641,
       "base_apy": 0.42,
       "net_apy": 0.4095,
       "url": "https://defillama.com/yields/pool/a4e8526a-c2c1-4066-9ce1-2032dbf413ae"
@@ -984,7 +960,7 @@
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 85453,
+      "tvlUsd": 86201,
       "base_apy": 0.42,
       "net_apy": 0.4095,
       "url": "https://defillama.com/yields/pool/7ca1a708-5028-4488-865c-35d961bbd096"
@@ -992,7 +968,7 @@
     {
       "protocol": "fluid-lending",
       "symbol": "WETH",
-      "tvlUsd": 35913,
+      "tvlUsd": 36227,
       "base_apy": 0.42,
       "net_apy": 0.4095,
       "url": "https://defillama.com/yields/pool/9ecca377-7027-4abe-82f8-4bdc54c0dad9"
@@ -1000,31 +976,39 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 12832837,
-      "base_apy": 0.40575,
-      "net_apy": 0.39525,
+      "tvlUsd": 12965012,
+      "base_apy": 0.40255,
+      "net_apy": 0.39205,
       "url": "https://defillama.com/yields/pool/2b9bf1c6-a018-4e93-a32f-7cf6ccd311fc"
-    },
-    {
-      "protocol": "peapods-finance",
-      "symbol": "WETH",
-      "tvlUsd": 30858,
-      "base_apy": 0.40069,
-      "net_apy": 0.39019,
-      "url": "https://defillama.com/yields/pool/2fc7212e-dfdf-4bc5-8772-aef7a1602c41"
     },
     {
       "protocol": "vesu",
       "symbol": "ETH",
-      "tvlUsd": 367086,
-      "base_apy": 0.39426,
-      "net_apy": 0.38376,
+      "tvlUsd": 370194,
+      "base_apy": 0.39427,
+      "net_apy": 0.38377,
       "url": "https://defillama.com/yields/pool/5463312d-2d5f-48a7-a962-2fba78ffbd6a"
+    },
+    {
+      "protocol": "peapods-finance",
+      "symbol": "WETH",
+      "tvlUsd": 31439,
+      "base_apy": 0.3926,
+      "net_apy": 0.3821,
+      "url": "https://defillama.com/yields/pool/2fc7212e-dfdf-4bc5-8772-aef7a1602c41"
+    },
+    {
+      "protocol": "layerbank",
+      "symbol": "WETH",
+      "tvlUsd": 816741,
+      "base_apy": 0.39218,
+      "net_apy": 0.38168,
+      "url": "https://defillama.com/yields/pool/7302f215-ce1e-5141-9f3a-a7443c9702cf"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 17556,
+      "tvlUsd": 17830,
       "base_apy": 0.39027,
       "net_apy": 0.37977,
       "url": "https://defillama.com/yields/pool/54a71c43-1fe5-40ac-823e-4dd73f775686"
@@ -1032,15 +1016,15 @@
     {
       "protocol": "venus-core-pool",
       "symbol": "ETH",
-      "tvlUsd": 19579721,
-      "base_apy": 0.34438,
-      "net_apy": 0.33388,
+      "tvlUsd": 19746070,
+      "base_apy": 0.34384,
+      "net_apy": 0.33334,
       "url": "https://defillama.com/yields/pool/de8928ad-d03a-423d-92d7-3c4648e3ffd2"
     },
     {
       "protocol": "segment-finance",
       "symbol": "WETH",
-      "tvlUsd": 28157,
+      "tvlUsd": 28702,
       "base_apy": 0.33388,
       "net_apy": 0.32338,
       "url": "https://defillama.com/yields/pool/e15573de-a1bf-49e2-9a84-9f3574b7dedb"
@@ -1048,7 +1032,7 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 130114,
+      "tvlUsd": 131247,
       "base_apy": 0.32641,
       "net_apy": 0.31591,
       "url": "https://defillama.com/yields/pool/1b9f6e32-d7d0-4261-8fd8-7921d8a43d91"
@@ -1056,31 +1040,31 @@
     {
       "protocol": "kamino-lend",
       "symbol": "ETH",
-      "tvlUsd": 1411958,
-      "base_apy": 0.31324,
-      "net_apy": 0.30274,
+      "tvlUsd": 1423638,
+      "base_apy": 0.31298,
+      "net_apy": 0.30248,
       "url": "https://defillama.com/yields/pool/1290c9f5-e71c-4152-b3e8-d5f2c120e2e9"
     },
     {
       "protocol": "rujira-money-market",
       "symbol": "ETH",
-      "tvlUsd": 18444,
-      "base_apy": 0.27252,
-      "net_apy": 0.26202,
+      "tvlUsd": 18791,
+      "base_apy": 0.27253,
+      "net_apy": 0.26203,
       "url": "https://defillama.com/yields/pool/d2c80402-7c8d-528d-ac41-6d34cacc5acb"
     },
     {
       "protocol": "vesper",
       "symbol": "ETH",
-      "tvlUsd": 1118734,
-      "base_apy": 0.21,
-      "net_apy": 0.1995,
+      "tvlUsd": 1125446,
+      "base_apy": 0.27,
+      "net_apy": 0.2595,
       "url": "https://defillama.com/yields/pool/359dd5cd-67a6-4f6a-83db-1edb301637e7"
     },
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 11049,
+      "tvlUsd": 12132,
       "base_apy": 0.10449,
       "net_apy": 0.09399,
       "url": "https://defillama.com/yields/pool/1eb9d71a-a8c6-40ad-a3cd-a3d006cd6d25"
@@ -1088,7 +1072,7 @@
     {
       "protocol": "deltaprime",
       "symbol": "WETH",
-      "tvlUsd": 52696,
+      "tvlUsd": 53105,
       "base_apy": 0.09504,
       "net_apy": 0.08454,
       "url": "https://defillama.com/yields/pool/877ad94d-4acd-4e19-8ebd-aa1575d08d00"
@@ -1096,7 +1080,7 @@
     {
       "protocol": "symbiosis",
       "symbol": "WETH",
-      "tvlUsd": 48305,
+      "tvlUsd": 48673,
       "base_apy": 0.08363,
       "net_apy": 0.07313,
       "url": "https://defillama.com/yields/pool/c0d3b0c6-f517-4a5e-8713-95af464ff081"
@@ -1104,7 +1088,7 @@
     {
       "protocol": "bifi",
       "symbol": "ETH",
-      "tvlUsd": 283771,
+      "tvlUsd": 286018,
       "base_apy": 0.0815,
       "net_apy": 0.071,
       "url": "https://defillama.com/yields/pool/e5686448-3686-4da2-8863-5d3b2647b816"
@@ -1112,15 +1096,15 @@
     {
       "protocol": "aave-v4",
       "symbol": "WETH",
-      "tvlUsd": 287092,
-      "base_apy": 0.05964,
-      "net_apy": 0.04914,
+      "tvlUsd": 287825,
+      "base_apy": 0.06024,
+      "net_apy": 0.04974,
       "url": "https://defillama.com/yields/pool/4edd42a5-18c5-551c-bd94-08e8a9ff89de"
     },
     {
       "protocol": "dolomite",
       "symbol": "WETH",
-      "tvlUsd": 318728,
+      "tvlUsd": 323455,
       "base_apy": 0.04431,
       "net_apy": 0.03381,
       "url": "https://defillama.com/yields/pool/3bcbd70c-1610-462c-9761-222546502782"
@@ -1128,47 +1112,39 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 1153369,
+      "tvlUsd": 1163452,
       "base_apy": 0.04404,
       "net_apy": 0.03354,
       "url": "https://defillama.com/yields/pool/ffbec904-917e-4e2a-a169-c16d2c3b5059"
     },
     {
-      "protocol": "bancor-v3",
-      "symbol": "ETH",
-      "tvlUsd": 5735148,
-      "base_apy": 0.04024,
-      "net_apy": 0.02974,
-      "url": "https://defillama.com/yields/pool/37dcaa36-0839-4a8c-96a3-fac2bb31138a"
-    },
-    {
       "protocol": "curvance",
       "symbol": "WETH",
-      "tvlUsd": 92135,
+      "tvlUsd": 92940,
       "base_apy": 0.02858,
       "net_apy": 0.01808,
       "url": "https://defillama.com/yields/pool/35899a86-f2a3-46b3-b537-d3258803d21b"
     },
     {
-      "protocol": "extra-finance-xlend",
-      "symbol": "WETH",
-      "tvlUsd": 117417,
-      "base_apy": 0.02151,
-      "net_apy": 0.01101,
-      "url": "https://defillama.com/yields/pool/201dab71-ef7f-47c7-ba7a-b62868df9d37"
+      "protocol": "bancor-v3",
+      "symbol": "ETH",
+      "tvlUsd": 5735148,
+      "base_apy": 0.02018,
+      "net_apy": 0.00968,
+      "url": "https://defillama.com/yields/pool/37dcaa36-0839-4a8c-96a3-fac2bb31138a"
     },
     {
       "protocol": "tydro",
       "symbol": "WETH",
-      "tvlUsd": 5713182,
-      "base_apy": 0.02004,
-      "net_apy": 0.00954,
+      "tvlUsd": 5777612,
+      "base_apy": 0.01999,
+      "net_apy": 0.00949,
       "url": "https://defillama.com/yields/pool/15baa435-9e38-4688-a345-6fe5783235ae"
     },
     {
       "protocol": "tectonic",
       "symbol": "WETH",
-      "tvlUsd": 1422618,
+      "tvlUsd": 1434812,
       "base_apy": 0.01972,
       "net_apy": 0.00922,
       "url": "https://defillama.com/yields/pool/cb0760b3-ab98-4b76-bbb4-d466f351dc3d"
@@ -1176,15 +1152,23 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 118155,
+      "tvlUsd": 119187,
       "base_apy": 0.01396,
       "net_apy": 0.00346,
       "url": "https://defillama.com/yields/pool/4a0e9f84-09a0-491a-aa5e-269813d31a59"
     },
     {
+      "protocol": "extra-finance-xlend",
+      "symbol": "WETH",
+      "tvlUsd": 137073,
+      "base_apy": 0.0117,
+      "net_apy": 0.0012,
+      "url": "https://defillama.com/yields/pool/201dab71-ef7f-47c7-ba7a-b62868df9d37"
+    },
+    {
       "protocol": "justlend-v1",
       "symbol": "ETH",
-      "tvlUsd": 707560367,
+      "tvlUsd": 714801062,
       "base_apy": 0.00082,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/ae255d3e-5f02-4edd-aab3-ba43eead3a06"
@@ -1192,7 +1176,7 @@
     {
       "protocol": "sky-lending",
       "symbol": "WETH",
-      "tvlUsd": 430400735,
+      "tvlUsd": 433692109,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/51d2f8d4-1fb5-4f6b-938b-e9cd17ca1ceb"
@@ -1200,7 +1184,7 @@
     {
       "protocol": "sky-lending",
       "symbol": "WETH",
-      "tvlUsd": 341474266,
+      "tvlUsd": 344085599,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/54600482-cfb9-4dd9-a73b-342cffd4644a"
@@ -1208,7 +1192,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 127428727,
+      "tvlUsd": 129983208,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/660e240a-ab18-43af-9d24-0245828f903f"
@@ -1216,7 +1200,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 113315907,
+      "tvlUsd": 113837545,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/072f6554-daa7-4708-80ba-371b896a89db"
@@ -1224,7 +1208,7 @@
     {
       "protocol": "liquity-v1",
       "symbol": "ETH",
-      "tvlUsd": 100801833,
+      "tvlUsd": 101339803,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/ddd25534-e3d5-4e4e-9b99-d3102323ac61"
@@ -1232,7 +1216,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 67028234,
+      "tvlUsd": 67427729,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/94657e4e-5345-48f0-9132-f7a709e2021e"
@@ -1240,7 +1224,7 @@
     {
       "protocol": "compound-v2",
       "symbol": "WETH",
-      "tvlUsd": 29014319,
+      "tvlUsd": 29236199,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/1e5da7c6-59bb-49bd-9f97-4f4fceeffad4"
@@ -1248,7 +1232,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 17113890,
+      "tvlUsd": 17231647,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/c17dcd78-e16e-474a-8661-443a2959c078"
@@ -1256,7 +1240,7 @@
     {
       "protocol": "alchemix-v3",
       "symbol": "WETH",
-      "tvlUsd": 16070466,
+      "tvlUsd": 16178083,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/d2c913a6-25be-5c09-bd32-72c63db7c660"
@@ -1264,7 +1248,7 @@
     {
       "protocol": "liquity-v2",
       "symbol": "ETH",
-      "tvlUsd": 8554975,
+      "tvlUsd": 8620397,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/2c20c54c-f42d-4fb0-b474-28dad8f7b1b4"
@@ -1272,7 +1256,7 @@
     {
       "protocol": "aave-v4",
       "symbol": "WETH",
-      "tvlUsd": 6282706,
+      "tvlUsd": 6333882,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/905359b0-509c-48ab-b8aa-fece2e5002ad"
@@ -1280,7 +1264,7 @@
     {
       "protocol": "midas-rwa",
       "symbol": "ETH",
-      "tvlUsd": 4938705,
+      "tvlUsd": 4968428,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/7380a44d-da0e-460b-b149-0c2f2f271316"
@@ -1288,7 +1272,7 @@
     {
       "protocol": "sky-lending",
       "symbol": "WETH",
-      "tvlUsd": 3412466,
+      "tvlUsd": 3438562,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/44c94cb2-8af3-4b7a-8cb5-0784ddcf3471"
@@ -1296,7 +1280,7 @@
     {
       "protocol": "crvusd",
       "symbol": "WETH",
-      "tvlUsd": 2772030,
+      "tvlUsd": 2799752,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/fd9e9a70-84fe-43fc-a76b-d3efcd0ead10"
@@ -1304,7 +1288,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 2728777,
+      "tvlUsd": 2748912,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/0e289cf3-fee2-43fc-b387-ae7a20cfaf07"
@@ -1312,7 +1296,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 2471669,
+      "tvlUsd": 2476488,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/d83facac-3757-4b19-a84c-f3c0850dfe2a"
@@ -1320,7 +1304,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 2193025,
+      "tvlUsd": 2248260,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/4e7fd7a4-4f10-421a-8ba0-0531b105bddb"
@@ -1328,7 +1312,7 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 925605,
+      "tvlUsd": 933690,
       "base_apy": 0.00521,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/5335b797-b623-4ed1-a492-880cbabb053a"
@@ -1336,7 +1320,7 @@
     {
       "protocol": "frankencoin",
       "symbol": "WETH",
-      "tvlUsd": 697679,
+      "tvlUsd": 703015,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/e602138e-8793-4bef-93fe-965bf25732ae"
@@ -1344,7 +1328,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 556898,
+      "tvlUsd": 561762,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/b1bbfcb3-6af7-4511-8ec6-e1b3eacf4a74"
@@ -1352,7 +1336,7 @@
     {
       "protocol": "gearbox",
       "symbol": "WETH",
-      "tvlUsd": 537020,
+      "tvlUsd": 541127,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/c11cb1b9-3cd5-4252-93da-51b130fc4f45"
@@ -1360,7 +1344,7 @@
     {
       "protocol": "extra-finance-leverage-farming",
       "symbol": "WETH",
-      "tvlUsd": 501496,
+      "tvlUsd": 505507,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/a9865520-5058-42ac-9a8b-99e021f2831a"
@@ -1368,7 +1352,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 336089,
+      "tvlUsd": 338801,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/aff4aa50-22e2-54a4-a10e-0aa2440f1552"
@@ -1376,55 +1360,23 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 320345,
+      "tvlUsd": 322902,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/63cc2647-59e4-4e8a-ab04-8f442279b931"
     },
     {
-      "protocol": "exactly",
-      "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.0,
+      "protocol": "liquidium-cross-chain",
+      "symbol": "ETH",
+      "tvlUsd": 287002,
+      "base_apy": 0.00151,
       "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/a227de72-94da-5a13-8af0-6d26fbbebecb"
+      "url": "https://defillama.com/yields/pool/f38fe362-1938-5542-92b0-d0af1ec13d33"
     },
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/e6a1f1be-4471-5af0-9bbe-fc64f96536c9"
-    },
-    {
-      "protocol": "exactly",
-      "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/d96d1b4e-1ba3-4f23-8f88-7a0bb4cd06f3"
-    },
-    {
-      "protocol": "exactly",
-      "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/c5d416fa-6063-4573-96ec-fd3f3764e20f"
-    },
-    {
-      "protocol": "exactly",
-      "symbol": "WETH",
-      "tvlUsd": 283997,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/b2a0bbd1-c585-5156-b710-20a933c0f27e"
-    },
-    {
-      "protocol": "exactly",
-      "symbol": "WETH",
-      "tvlUsd": 283997,
+      "tvlUsd": 286482,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/cb2efe9f-8c4c-40cb-8fdd-e4a5c4d64e29"
@@ -1432,7 +1384,7 @@
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
+      "tvlUsd": 286482,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/340b9333-6674-53f4-9b06-7f639e151fd7"
@@ -1440,7 +1392,7 @@
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
+      "tvlUsd": 286482,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/bd4ab57e-e64e-4ba2-a506-54ec45b85946"
@@ -1448,7 +1400,7 @@
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
+      "tvlUsd": 286482,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/6a11a3b4-2e16-5cb5-821d-3a90c67d7bb0"
@@ -1456,23 +1408,55 @@
     {
       "protocol": "exactly",
       "symbol": "WETH",
-      "tvlUsd": 283997,
+      "tvlUsd": 286482,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/47710c55-d128-4d39-bc1d-7afc5b9c56d1"
     },
     {
-      "protocol": "liquidium-cross-chain",
-      "symbol": "ETH",
-      "tvlUsd": 280748,
-      "base_apy": 0.00166,
+      "protocol": "exactly",
+      "symbol": "WETH",
+      "tvlUsd": 286482,
+      "base_apy": 0.0,
       "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/f38fe362-1938-5542-92b0-d0af1ec13d33"
+      "url": "https://defillama.com/yields/pool/a227de72-94da-5a13-8af0-6d26fbbebecb"
+    },
+    {
+      "protocol": "exactly",
+      "symbol": "WETH",
+      "tvlUsd": 286482,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/e6a1f1be-4471-5af0-9bbe-fc64f96536c9"
+    },
+    {
+      "protocol": "exactly",
+      "symbol": "WETH",
+      "tvlUsd": 286482,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/d96d1b4e-1ba3-4f23-8f88-7a0bb4cd06f3"
+    },
+    {
+      "protocol": "exactly",
+      "symbol": "WETH",
+      "tvlUsd": 286482,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/c5d416fa-6063-4573-96ec-fd3f3764e20f"
+    },
+    {
+      "protocol": "exactly",
+      "symbol": "WETH",
+      "tvlUsd": 286482,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/b2a0bbd1-c585-5156-b710-20a933c0f27e"
     },
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 264477,
+      "tvlUsd": 266528,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/7e903803-b675-404a-aa2c-6b6025158e4c"
@@ -1480,7 +1464,7 @@
     {
       "protocol": "aave-v3",
       "symbol": "WETH",
-      "tvlUsd": 229644,
+      "tvlUsd": 231650,
       "base_apy": 0.00454,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/8a0ed79f-2471-4092-b756-1e2e6daaf28d"
@@ -1488,7 +1472,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 176857,
+      "tvlUsd": 178380,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/63f78424-8029-4c6a-b19c-d81143a77550"
@@ -1496,31 +1480,31 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 156346,
+      "tvlUsd": 158448,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/01481b65-d7e9-5dc6-82a2-c32b2d2b117d"
     },
     {
-      "protocol": "morpho-blue",
-      "symbol": "WETH",
-      "tvlUsd": 103916,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/e2e56a4b-56b8-4106-a90b-9645992e65fb"
-    },
-    {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 102188,
+      "tvlUsd": 103081,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/cc9d790f-e618-447a-8552-239fc7f6b58c"
     },
     {
+      "protocol": "morpho-blue",
+      "symbol": "WETH",
+      "tvlUsd": 102642,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/e2e56a4b-56b8-4106-a90b-9645992e65fb"
+    },
+    {
       "protocol": "curve-llamalend",
       "symbol": "WETH",
-      "tvlUsd": 97282,
+      "tvlUsd": 99892,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/653b9b46-53af-4122-811f-3b69ba1adc5e"
@@ -1528,7 +1512,7 @@
     {
       "protocol": "more-markets",
       "symbol": "WETH",
-      "tvlUsd": 97269,
+      "tvlUsd": 98119,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/e465ca11-dd6a-41cf-a784-99637f42baca"
@@ -1536,7 +1520,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 93041,
+      "tvlUsd": 93854,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/87188e84-4b9c-48d7-9512-75a522e1727f"
@@ -1544,7 +1528,7 @@
     {
       "protocol": "extra-finance-leverage-farming",
       "symbol": "WETH",
-      "tvlUsd": 85027,
+      "tvlUsd": 85707,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/b53f5aab-3047-4bd7-afde-2ee5a91bc2e3"
@@ -1552,7 +1536,7 @@
     {
       "protocol": "vesu",
       "symbol": "ETH",
-      "tvlUsd": 82492,
+      "tvlUsd": 83190,
       "base_apy": 0.00782,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/b23915c7-7050-48ba-ab7c-ba1da676c160"
@@ -1560,7 +1544,7 @@
     {
       "protocol": "inverse-finance-firm",
       "symbol": "WETH",
-      "tvlUsd": 79446,
+      "tvlUsd": 80054,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/dcbc0158-f4d3-4a8f-afeb-74b1e1b22a0c"
@@ -1568,7 +1552,7 @@
     {
       "protocol": "navi-lending",
       "symbol": "WETH",
-      "tvlUsd": 78944,
+      "tvlUsd": 79590,
       "base_apy": 0.00202,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/57d223b6-3256-4c84-887d-4f9897aebf10"
@@ -1576,7 +1560,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 73083,
+      "tvlUsd": 73666,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/c2ef148c-5213-44e3-b284-3f4d16805424"
@@ -1584,15 +1568,15 @@
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 71222,
-      "base_apy": 0.00039,
+      "tvlUsd": 62346,
+      "base_apy": 0.00051,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/589aa5cd-aeab-433e-aefc-9d0992796430"
     },
     {
       "protocol": "curve-llamalend",
       "symbol": "WETH",
-      "tvlUsd": 59284,
+      "tvlUsd": 59294,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/bbaf3f89-7c1a-48fd-845b-b04f85c133d5"
@@ -1600,7 +1584,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 57078,
+      "tvlUsd": 57520,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/f91555bf-2cb4-412f-96e5-f2806751f95e"
@@ -1608,7 +1592,7 @@
     {
       "protocol": "euler-v2",
       "symbol": "WETH",
-      "tvlUsd": 46016,
+      "tvlUsd": 46418,
       "base_apy": 0.0008,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/31785829-a658-4ed5-80df-f411615b4fb0"
@@ -1616,7 +1600,7 @@
     {
       "protocol": "frankencoin",
       "symbol": "WETH",
-      "tvlUsd": 42379,
+      "tvlUsd": 42703,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/67f00831-ffb0-5d6c-b7f1-9bd459587e52"
@@ -1624,7 +1608,7 @@
     {
       "protocol": "curve-llamalend",
       "symbol": "WETH",
-      "tvlUsd": 41491,
+      "tvlUsd": 41498,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/846d6185-1234-462e-a0bc-3092107dbf18"
@@ -1632,7 +1616,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 41097,
+      "tvlUsd": 41416,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/5fe31d6b-1629-439c-a9ed-620abae1a329"
@@ -1640,7 +1624,7 @@
     {
       "protocol": "vesu",
       "symbol": "ETH",
-      "tvlUsd": 35968,
+      "tvlUsd": 36273,
       "base_apy": 0.0009,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/c542c7f1-c9d6-4e4f-b90c-5bc167d93514"
@@ -1648,7 +1632,7 @@
     {
       "protocol": "gains-network",
       "symbol": "WETH",
-      "tvlUsd": 32995,
+      "tvlUsd": 33284,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/84a9e95d-d479-4f57-8fbe-0dc3eaf5c5e2"
@@ -1656,7 +1640,7 @@
     {
       "protocol": "termmax",
       "symbol": "WETH",
-      "tvlUsd": 26514,
+      "tvlUsd": 26717,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/7fd54ab1-db37-40c6-a8c2-8ef11f631fea"
@@ -1664,7 +1648,7 @@
     {
       "protocol": "native-credit-pool",
       "symbol": "WETH",
-      "tvlUsd": 26497,
+      "tvlUsd": 26709,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/9f1d3455-050c-482c-93e0-e1271d240cec"
@@ -1672,15 +1656,23 @@
     {
       "protocol": "extra-finance-leverage-farming",
       "symbol": "WETH",
-      "tvlUsd": 23378,
+      "tvlUsd": 23583,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/c833c18d-7d54-421a-bb80-174233be7568"
     },
     {
+      "protocol": "curve-llamalend",
+      "symbol": "WETH",
+      "tvlUsd": 21089,
+      "base_apy": 0.0,
+      "net_apy": 0.0,
+      "url": "https://defillama.com/yields/pool/317f2585-37ee-444a-862f-446a6173096a"
+    },
+    {
       "protocol": "midas-rwa",
       "symbol": "ETH",
-      "tvlUsd": 18928,
+      "tvlUsd": 19042,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/df1eba23-788b-54b2-8522-f78bed9af239"
@@ -1688,23 +1680,15 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 17527,
+      "tvlUsd": 17680,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/0714fc5c-30f9-41e6-980f-994579e38920"
     },
     {
-      "protocol": "curve-llamalend",
-      "symbol": "WETH",
-      "tvlUsd": 17094,
-      "base_apy": 0.0,
-      "net_apy": 0.0,
-      "url": "https://defillama.com/yields/pool/317f2585-37ee-444a-862f-446a6173096a"
-    },
-    {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 16782,
+      "tvlUsd": 16916,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/9c21bcbb-20d7-46f2-8804-fda2e05a3a06"
@@ -1712,7 +1696,7 @@
     {
       "protocol": "morpho-blue",
       "symbol": "WETH",
-      "tvlUsd": 15900,
+      "tvlUsd": 16039,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/6eab417e-e9e8-4d5e-b8f7-88add51f44d9"
@@ -1720,7 +1704,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 12378,
+      "tvlUsd": 12486,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/86136467-14aa-4b35-b794-b3322902dc5b"
@@ -1728,7 +1712,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 12192,
+      "tvlUsd": 12298,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/15c8e294-d3e3-4006-99d3-fd2ee46a4544"
@@ -1736,7 +1720,7 @@
     {
       "protocol": "compound-v3",
       "symbol": "WETH",
-      "tvlUsd": 10967,
+      "tvlUsd": 11055,
       "base_apy": 0.0,
       "net_apy": 0.0,
       "url": "https://defillama.com/yields/pool/75108987-6374-4e2b-8de5-56181758e532"
